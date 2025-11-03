@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!--splide -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Monospace</title>
+  </head>
+  <body>
+    <!--header-->
+    <header>
+      <div class="nav-div" id="navDiv">
+        <!--burgermenu-->
+        <div id="burgerM">
+          <div id="target">
+            <i class="fa-solid fa-list" id="icon"> </i>
+          </div>
+        </div>
+
+        <div id="options">
+          <ul>
+            <li class="list">home</li>
+            <li class="list">about us</li>
+            <li class="list">contact us</li>
+            <li class="list">login</li>
+          </ul>
+        </div>
+        <!--h1 text-->
+        <h1 class="maintext">
+          <label for="h1"><i class="fa-solid fa-web-awesome"></i></label
+          >Monospace
+        </h1>
+        <h2 class="maintext">about us</h2>
+        <h2 class="maintext">our products</h2>
+        <button name="login" class="login-button" id="loginB">
+          <i class="fa-solid fa-user"></i>login
+        </button>
+      </div>
+    </header>
+    <!--hidden form valid html-->
+    <section>
+      <form action="" id="register-form" method="">
+        <button class="close" id="closeB">X</button>
+        <input
+          type="text"
+          placeholder="username here"
+          name="username"
+          class="loginIp"
+          id="username-text"
+        />
+        <p class="error-text" id="error-username"></p>
+        <input
+          type="password"
+          placeholder="password here"
+          name="password"
+          class="loginIp"
+          id="password-text"
+        />
+        <p class="error-text" id="error-password"></p>
+        <input
+          type="password"
+          placeholder="repeat password"
+          name="passwordR"
+          class="loginIp"
+          id="password-repeat"
+        />
+        <p class="error-text" id="error-passwordR"></p>
+        <input
+          type="email"
+          placeholder="email here"
+          name="email"
+          class="loginIp"
+          id="emailText"
+        />
+        <p class="myemail" id="error-email"></p>
+        <div>
+          <input type="radio" name="gender" class="gender-radio" />
+          <label for="">Male</label>
+          <input type="radio" name="gender" class="gender-radio" />
+          <label for="">Female</label>
+          <p class="error-text" id="error-gender"></p>
+        </div>
+        <div>
+          <input type="checkbox" id="check" name="agree" />
+          <label for="check"> agree terms and condicions</label>
+          <p class="error-text" id="error-agree"></p>
+        </div>
+        <button type="submit" id="submitB">submit</button>
+      </form>
+    </section>
+    <!--slider-->
+
+    <br />
+    <section class="splide" aria-label="Splide Basic HTML Example">
+      <div class="splide__track">
+        <ul class="splide__list">
+          <li class="splide__slide">
+            <img src="fotos/foto1.jpg" alt="foto 1" class="sliderImg" />
+          </li>
+          <li class="splide__slide">
+            <img src="fotos/foto4.jpg" alt="foto 2" class="sliderImg" />
+          </li>
+          <li class="splide__slide">
+            <img src="fotos/foto5.jpg" alt="foto 3" class="sliderImg" />
+          </li>
+          <li class="splide__slide">
+            <img src="fotos/foto1.jpg" alt="foto 4" class="sliderImg" />
+          </li>
+          <li class="splide__slide">
+            <img src="fotos/foto3.jpg" alt="foto 5" class="sliderImg" />
+          </li>
+          <li class="splide__slide">
+            <img src="fotos/foto2.jpg" alt="foto 6" class="sliderImg" />
+          </li>
+        </ul>
+        <h2>
+          Welcome to our <b>website</b>, here you can see some of our products
+          results, at here you can use you're fantasy at its <b>Max</b>.
+        </h2>
+      </div>
+    </section>
+    <section>
+      <div class="cookie" id="divMain">
+        <i class="fa-solid fa-cookie"></i>
+        <h2>agree a cookie</h2>
+        <input type="checkbox" id="myCheckBox" />
+      </div>
+    </section>
+    <br />
+    <div class="ourStory">
+      <div id="childS" class="acordionI">
+        <div id="beforeT1">
+          <h2>story of CEO<label for="beforeT1"><i class="fa-solid fa-arrow-down"></i></label></h2> 
+        </div>
+        <div  class="afterText ">
+        <h3 class="descT">
+          Our story started when <b>CEO</b> of this company was child, she was
+          always into having cool and modest items and cloth so her dream become
+          to be best...
+        </h3>
+      </div>
+      </div>
+      <div id="childG" class="acordionI">
+      <div id="beforeT2" >
+        <h2>story of product <label for="beforeT2"><i class="fa-solid fa-arrow-down"></i></label></h2>
+      </div>
+        <div   class="afterText ">
+        <div>
+        <h3 class="descT">
+          But to make style out of some thing first that thing have to exist, so
+          thats why now days our company makes a products thats most diffrent
+          in style and have best <b>quality</b>
+        </h3>
+      </div>
+      </div>
+    </div>
+    <br />
+    
+    <div class="prodcutWrapermy" id="prodWraper">
+     <div class="searchbar">
+    <input type="search" name="search" placeholder="enter product" id="searchMyInput">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+    </div>
+
+    <!--footer-->
+    <footer>
+      <div class="footer">
+        <h2>thats end here</h2>
+        <h2>contact us</h2>
+        <button  id="goTop" title="Go to top">
+          go Top
+        </button>
+      </div>
+    </footer>
+
+    <!--javascripts dakavshireba-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script></script>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
